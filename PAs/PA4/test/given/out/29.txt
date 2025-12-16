@@ -1,0 +1,5 @@
+Enter a nonzero positive integer to run the corresponding test.
+Enter 0 to use the social media frontend.
+>> Testing ReplyPost::to_json
+The JSON representation of this reply post is:
+{"creator":1,"id":1,"liked":[1,2,0,3],"original":0,"reply_text":"As one of the experts on high-temperature metallurgy, I have long been fascinated by the prospect...","tags":["Backend Support"],"title":"Backend Materials Support","type":"reply"}

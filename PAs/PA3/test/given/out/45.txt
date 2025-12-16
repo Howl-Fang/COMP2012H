@@ -1,0 +1,4 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing Map<std::string, int>::delete_key
+The key COMP 1023 does not exist in the map.

@@ -1,0 +1,7 @@
+Enter a nonzero positive integer to run the corresponding test.
+Enter 0 to use the social media frontend.
+>> Testing User::compute_popularity_from_posts
+The post popularity of user 1 is 7.6.
+The post popularity of user 2 is 1.72.
+The post popularity of user 3 is 0.
+The post popularity of user 4 is 3.6784.

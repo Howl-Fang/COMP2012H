@@ -1,0 +1,5 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing Document::to_title_vector(const List&)
+The pairs in the search vector are as follows:
+HKUST, 1

@@ -1,0 +1,4 @@
+Enter a nonzero positive integer to run the corresponding test.
+Enter 0 to use the social media frontend.
+>> Testing Post::compute_overall_popularity
+The overall popularity of the repost is 0.02.

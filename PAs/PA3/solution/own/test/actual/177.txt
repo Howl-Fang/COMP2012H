@@ -1,0 +1,6 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing SearchEngine::suggest_similar
+The result of searching for similar documents as designing exams is:
+3.24641 Document 3, designing labs
+0.760803 Document 2, designing programming assignments

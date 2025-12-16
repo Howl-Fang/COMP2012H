@@ -1,0 +1,4 @@
+Please enter the test case to run: Testing Config::get_highest_submission
+The highest submission for student 0 is not found.
+The highest submission for student 0 has a score of 0.
+The highest submission for student 0 has a score of 6.

@@ -1,0 +1,5 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing List<Course>::sort
+The elements in the list after sorting are:
+COMP4451(Game Programming) COMP4461(Human-Computer Interaction) HUMA2103(Introduction to Music Composition) HUMA2103(Introduction to Music Composition) HUMA2107(Introduction to Electronic Music Composition) 

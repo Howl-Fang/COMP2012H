@@ -1,0 +1,5 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing SearchEngine::query(Map&)
+The result of searching for "Documentation" is:
+0.05547 Document 0, designing assessments

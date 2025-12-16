@@ -1,0 +1,2 @@
+Please enter the test case number.
+>> Testing Bst<T>::Bst(const Bst<T>&, vector<int (*)(const T&, const T&)>) / Bst<T>::~Bst()

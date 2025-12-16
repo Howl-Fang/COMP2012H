@@ -1,0 +1,5 @@
+Enter a nonzero positive integer to run the corresponding test.
+Enter 0 to use the social media frontend.
+>> Testing SocialMedia::SocialMedia(const json&)
+The first user is equal after calling the constructor.
+The first post is equal after calling the constructor.

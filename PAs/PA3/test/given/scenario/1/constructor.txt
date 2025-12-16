@@ -1,0 +1,2 @@
+Constructors in C++
+Constructors in C++ are used to initialize objects. They can have parameters, though this is optional. They are declared as a function which has the same name as the class and does not have a return type (even void).

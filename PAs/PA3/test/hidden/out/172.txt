@@ -1,0 +1,6 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing SearchEngine::query(List&)
+The result of searching for "Helpful Tools" is:
+0.299813 Document 1, zinc
+0.210819 Document 2, piazza

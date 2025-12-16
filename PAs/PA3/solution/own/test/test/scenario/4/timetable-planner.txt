@@ -1,0 +1,2 @@
+Timetable Planner
+The timetable planner allows students to plan their timetables around different combinations of courses in the next semester. Typically, students will create different alternate scenarios which they can select from given the waitlisting situation on the day of cours registration. There is a helpful browser extension for both Chromium and Firefox which allows you to plan earlier than the official release date.

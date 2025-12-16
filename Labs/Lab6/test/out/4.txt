@@ -1,0 +1,15 @@
+Spotify: You have launched a Spotify app.
+Playlist_0 Create: Let's jam!
+Playlist_1 Create: Let's jam!
+Playlist_0 Add: Fantasie, Op. 49
+Playlist_0 Add: Fantasie-Polonaise, Op. 61
+Playlist_1 Add: Funerailles
+Playlist_1 Add: Dante Sonata
+Playlist_0 Add: Piano Sonata No. 3, Op. 58
+The current status is: Fantasie-Polonaise, Op. 61
+Playlist_0 Add: Piano Sonata No. 2, Op. 35
+The current status is: Fantasie-Polonaise, Op. 61
+The current status is: Piano Sonata No. 2, Op. 35
+There is no more to redo!
+Playlist_1 Delete: Goodbye tunes :(
+Playlist_0 Delete: Goodbye tunes :(

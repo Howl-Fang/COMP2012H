@@ -1,0 +1,44 @@
+
+Welcome to the testing menu of the date-time library!
+0  - Exit
+1  - Test bool is_leap(int)
+2  - Test int get_strlen(const char*)
+3  - Test char* concat(const char*, const char*)
+4  - Test char* to_date(int, int, int)
+5  - Test char* to_time(int, int int)
+6  - Test char* to_datetime(const char*, const char*)
+7  - Test void split_date_time(const char*, char*&, char*&)
+8  - Test int compare_date(const char*, const char*)
+9  - Test int compare_time(const char*, const char*)
+10 - Test int compare_datetime(const char*, const char*)
+11 - Test char* to_duration(int, int, int, int, int, int)
+12 - Test bool is_zero(const char*)
+13 - Test char* get_duration_between(const char*, const char*)
+14 - Test char* add_duration_to(const char*, const char*)
+15 - Test char* subtract_duration_from(const char*, const char*)
+16 - Test char* simplify_duration(const char*)
+17 - Test char* multiply_duration(const char*, int)
+18 - Test char** generate_duration_seq(const char*, const char*, int)
+> Please enter the datetime to add to: Please enter the duration to add: The result of adding PT1H1M1S to 2025-08-31T21:20:58 is: 2025-08-31T22:21:59
+
+Welcome to the testing menu of the date-time library!
+0  - Exit
+1  - Test bool is_leap(int)
+2  - Test int get_strlen(const char*)
+3  - Test char* concat(const char*, const char*)
+4  - Test char* to_date(int, int, int)
+5  - Test char* to_time(int, int int)
+6  - Test char* to_datetime(const char*, const char*)
+7  - Test void split_date_time(const char*, char*&, char*&)
+8  - Test int compare_date(const char*, const char*)
+9  - Test int compare_time(const char*, const char*)
+10 - Test int compare_datetime(const char*, const char*)
+11 - Test char* to_duration(int, int, int, int, int, int)
+12 - Test bool is_zero(const char*)
+13 - Test char* get_duration_between(const char*, const char*)
+14 - Test char* add_duration_to(const char*, const char*)
+15 - Test char* subtract_duration_from(const char*, const char*)
+16 - Test char* simplify_duration(const char*)
+17 - Test char* multiply_duration(const char*, int)
+18 - Test char** generate_duration_seq(const char*, const char*, int)
+>

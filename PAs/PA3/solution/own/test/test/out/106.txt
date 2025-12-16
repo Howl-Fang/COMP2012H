@@ -1,0 +1,5 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing List<int*>::filter
+The dereferenced elements after filtering are:
+31 91 

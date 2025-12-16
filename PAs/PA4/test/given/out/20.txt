@@ -1,0 +1,7 @@
+Enter a nonzero positive integer to run the corresponding test.
+Enter 0 to use the social media frontend.
+>> Testing Repost::display
+The displayed post looks like this:
+Title:	Interesting Observations for Day 314
+Reposts:	Star Chart Updates, Day 314
+Liked by: 0 people

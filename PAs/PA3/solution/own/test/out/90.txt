@@ -1,0 +1,4 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing List<Course>::remove_first
+The index of COMP 3511 is: -1.

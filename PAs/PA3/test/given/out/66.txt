@@ -1,0 +1,7 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing SearchEngine::query(List&)
+The result of searching for "Constructors" is:
+1.5834 Document 0, constructors in c++
+1.17172 Document 1, types of constructors in c++
+0.11547 Document 2, destructors in c++

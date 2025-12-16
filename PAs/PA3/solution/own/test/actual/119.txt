@@ -1,0 +1,5 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing List<Course>::operator=
+The  elements in the list after assignment are:
+COMP4511(System Programming in Linux) COMP4521(Mobile Application Development) 

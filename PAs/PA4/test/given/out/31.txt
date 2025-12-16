@@ -1,0 +1,4 @@
+Enter a nonzero positive integer to run the corresponding test.
+Enter 0 to use the social media frontend.
+>> Testing User::compute_popularity_from_posts
+The post popularity of a user without posts is: 0.

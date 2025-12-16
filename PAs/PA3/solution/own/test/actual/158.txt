@@ -1,0 +1,6 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing SearchVector::operator*
+The weights of the search vector are:
+search, 4
+vector, 10

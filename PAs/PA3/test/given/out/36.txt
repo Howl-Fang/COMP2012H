@@ -1,0 +1,4 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing Map<std::string, int>::has_key
+The key COMP 4981 exists in the map.

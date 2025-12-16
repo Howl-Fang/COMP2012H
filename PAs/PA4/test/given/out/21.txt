@@ -1,0 +1,4 @@
+Enter a nonzero positive integer to run the corresponding test.
+Enter 0 to use the social media frontend.
+>> Testing Repost::compute_base_popularity
+The base popularity of the repost is: 0.

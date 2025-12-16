@@ -1,0 +1,2 @@
+Communication Directory
+The communication directory is very useful for finding groupmates. It allows you to find a student or staff member by their name, and gives you their home department and email.

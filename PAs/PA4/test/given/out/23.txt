@@ -1,0 +1,5 @@
+Enter a nonzero positive integer to run the corresponding test.
+Enter 0 to use the social media frontend.
+>> Testing Repost::to_json
+The JSON representation of the repost is:
+{"creator":1,"id":1,"liked":[1,2],"original":0,"tags":["More Observations","Star Chart"],"title":"Interesting Observations for Day 314","type":"repost"}

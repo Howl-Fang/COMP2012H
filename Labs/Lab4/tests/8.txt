@@ -1,0 +1,7 @@
+Please enter the test case to run: Testing Assignment::get_num_configs
+Assignment 1 has 0 configs.
+Assignment 2 has 1 configs.
+Assignment 1 has 4 configs.
+Assignment 2 has 2 configs.
+Assignment 1 has 3 configs.
+Assignment 2 has 2 configs.

@@ -1,0 +1,9 @@
+Spotify: You have launched a Spotify app.
+Playlist_0 Create: Let's jam!
+Playlist_0 Delete: Goodbye tunes :(
+Playlist_0 Create: Let's jam!
+Playlist_1 Create: Let's jam!
+Playlist_1 Delete: Goodbye tunes :(
+Playlist_1 Create: Let's jam!
+Playlist_0 Delete: Goodbye tunes :(
+Playlist_1 Delete: Goodbye tunes :(

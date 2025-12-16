@@ -1,0 +1,5 @@
+Enter a nonzero positive integer to run the corresponding test.
+Enter 0 to use the social media frontend.
+>> Testing SocialMedia::add_post / SocialMedia::delete_post / SocialMedia::get_post
+The post with ID 0 exists.
+The post with ID 0 does not exist.

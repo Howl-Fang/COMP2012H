@@ -1,0 +1,4 @@
+Enter a nonzero positive integer to run the corresponding test.
+Enter 0 to use the social media frontend.
+>> Testing from_base64
+The decoded bytes are ca fe ba be 

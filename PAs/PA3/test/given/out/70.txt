@@ -1,0 +1,7 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing SearchEngine::query(Map&)
+The result of searching for "music tempo" is:
+0.535245	Document 3, brief notes on tempo markings
+0.198387	Document 4, time signatures
+0.0792118	Document 2, ornaments in the baroque period

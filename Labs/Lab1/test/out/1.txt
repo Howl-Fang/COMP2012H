@@ -1,0 +1,78 @@
+Welcome to the room booking system of Room 3543!
+Please make a selection:
+0 - Exit
+1 - Print the current schedule
+2 - Check the availability of the room
+3 - Make a booking
+4 - Delete a booking
+5 - Suggest a timeslot
+>> The current schedule is:
+0 - 8 a.m., available.
+1 - 9 a.m., available.
+2 - 10 a.m., available.
+3 - 11 a.m., available.
+4 - 12 p.m., available.
+5 - 1 p.m., available.
+6 - 2 p.m., available.
+7 - 3 p.m., available.
+8 - 4 p.m., available.
+9 - 5 p.m., available.
+10 - 6 p.m., available.
+11 - 7 p.m., available.
+
+Welcome to the room booking system of Room 3543!
+Please make a selection:
+0 - Exit
+1 - Print the current schedule
+2 - Check the availability of the room
+3 - Make a booking
+4 - Delete a booking
+5 - Suggest a timeslot
+>> The index to timeslot map is as follows:
+0 - 8 a.m.
+1 - 9 a.m.
+2 - 10 a.m.
+3 - 11 a.m.
+4 - 12 p.m.
+5 - 1 p.m.
+6 - 2 p.m.
+7 - 3 p.m.
+8 - 4 p.m.
+9 - 5 p.m.
+10 - 6 p.m.
+11 - 7 p.m.
+Please enter an index to check: You can book this room at this timeslot!
+
+Welcome to the room booking system of Room 3543!
+Please make a selection:
+0 - Exit
+1 - Print the current schedule
+2 - Check the availability of the room
+3 - Make a booking
+4 - Delete a booking
+5 - Suggest a timeslot
+>> The index to timeslot map is as follows:
+0 - 8 a.m.
+1 - 9 a.m.
+2 - 10 a.m.
+3 - 11 a.m.
+4 - 12 p.m.
+5 - 1 p.m.
+6 - 2 p.m.
+7 - 3 p.m.
+8 - 4 p.m.
+9 - 5 p.m.
+10 - 6 p.m.
+11 - 7 p.m.
+Please enter all the indices to exclude from your suggestion one at a time.
+Enter -1 when you are done: Your suggested timeslot is 8 a.m.!
+
+Welcome to the room booking system of Room 3543!
+Please make a selection:
+0 - Exit
+1 - Print the current schedule
+2 - Check the availability of the room
+3 - Make a booking
+4 - Delete a booking
+5 - Suggest a timeslot
+>> 

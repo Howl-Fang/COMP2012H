@@ -1,0 +1,8 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing List<List<int>>::map
+The elements in each list after mapping are:
+The elements of list 1 are:
+20 12 
+The elements of list 2 are:
+20 11 26 33 

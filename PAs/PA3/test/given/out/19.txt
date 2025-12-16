@@ -1,0 +1,5 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing List<int>::map
+The original list is: 3 6 7 9 
+The new list is: 0 0 1 0 

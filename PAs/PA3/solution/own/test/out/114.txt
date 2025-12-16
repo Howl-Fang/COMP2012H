@@ -1,0 +1,5 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing List<int*>::sort
+The values pointed to by the pointers (sorted by descending order) are:
+5 1 -1 -3 

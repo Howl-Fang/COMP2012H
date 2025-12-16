@@ -1,0 +1,2 @@
+Destructors in C++
+Similarly, destructors are functions which help clean up after an object is out of scope or is deleted. They are usually written to clean up allocated dynamic memory. Unlike constructors, they cannot take any arguments, and are declared as a method with no return value (again, not even void) and with a tilde in front.

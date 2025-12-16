@@ -1,0 +1,5 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing List<Course>::map
+The elements in the list after mapping are:
+COMP4222 COMP4311 ELEC1010 ELEC1100 

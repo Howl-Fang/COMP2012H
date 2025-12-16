@@ -1,0 +1,5 @@
+Enter a nonzero positive integer to run the corresponding test.
+Enter 0 to use the social media frontend.
+>> Testing RegularPost::to_json
+The JSON for this post object is:
+{"content":"Please send help to Brittle Hollow! I've been stuck in the ruins for...","creator":0,"id":0,"liked":[0,1],"media":"","tags":["Ancient Technology","Rescue Mission"],"title":"Help Needed! Stuck in ancient ruins","type":"regular"}

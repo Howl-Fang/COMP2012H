@@ -1,0 +1,4 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing Map<int, Map<std::string, int>>::has_value
+The value {COMP2011: 4, COMP2012: 4} does not exist in the map.

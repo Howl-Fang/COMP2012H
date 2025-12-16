@@ -1,0 +1,5 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing List<std::string>::List(const List&)
+The original list is: COMP 3111H COMP 3511 COMP 3711H 
+The new list is: COMP 3111H COMP 3511 COMP 3711H 

@@ -1,0 +1,8 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing SearchEngine::query(List&)
+The result of searching for "Designing Exams" is:
+2.57443 Document 1, designing exams
+1.30392 Document 3, designing labs
+1.25 Document 0, designing assessments
+1.05704 Document 2, designing programming assignments

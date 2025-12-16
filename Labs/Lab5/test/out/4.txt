@@ -1,0 +1,229 @@
+Welcome to the office hour and exam paper check booking system!
+0 - Exit
+1 - Print the office hour queue
+2 - Print the exam paper check queue
+3 - Add an office hour booking
+4 - Add an exam paper check booking
+5 - Process an office hour booking from the front
+6 - Process an office hour check booking from the back
+7 - Process an exam paper check booking from the front
+8 - Process an exam paper check booking from the back
+>> There are 0 exam paper check booking.
+The elements of this deque are: 
+
+Welcome to the office hour and exam paper check booking system!
+0 - Exit
+1 - Print the office hour queue
+2 - Print the exam paper check queue
+3 - Add an office hour booking
+4 - Add an exam paper check booking
+5 - Process an office hour booking from the front
+6 - Process an office hour check booking from the back
+7 - Process an exam paper check booking from the front
+8 - Process an exam paper check booking from the back
+>> Please enter your seat number for booking an exam paper check: 
+Welcome to the office hour and exam paper check booking system!
+0 - Exit
+1 - Print the office hour queue
+2 - Print the exam paper check queue
+3 - Add an office hour booking
+4 - Add an exam paper check booking
+5 - Process an office hour booking from the front
+6 - Process an office hour check booking from the back
+7 - Process an exam paper check booking from the front
+8 - Process an exam paper check booking from the back
+>> Please enter your seat number for booking an exam paper check: 
+Welcome to the office hour and exam paper check booking system!
+0 - Exit
+1 - Print the office hour queue
+2 - Print the exam paper check queue
+3 - Add an office hour booking
+4 - Add an exam paper check booking
+5 - Process an office hour booking from the front
+6 - Process an office hour check booking from the back
+7 - Process an exam paper check booking from the front
+8 - Process an exam paper check booking from the back
+>> Please enter your seat number for booking an exam paper check: 
+Welcome to the office hour and exam paper check booking system!
+0 - Exit
+1 - Print the office hour queue
+2 - Print the exam paper check queue
+3 - Add an office hour booking
+4 - Add an exam paper check booking
+5 - Process an office hour booking from the front
+6 - Process an office hour check booking from the back
+7 - Process an exam paper check booking from the front
+8 - Process an exam paper check booking from the back
+>> Please enter your seat number for booking an exam paper check: 
+Welcome to the office hour and exam paper check booking system!
+0 - Exit
+1 - Print the office hour queue
+2 - Print the exam paper check queue
+3 - Add an office hour booking
+4 - Add an exam paper check booking
+5 - Process an office hour booking from the front
+6 - Process an office hour check booking from the back
+7 - Process an exam paper check booking from the front
+8 - Process an exam paper check booking from the back
+>> Please enter your seat number for booking an exam paper check: 
+Welcome to the office hour and exam paper check booking system!
+0 - Exit
+1 - Print the office hour queue
+2 - Print the exam paper check queue
+3 - Add an office hour booking
+4 - Add an exam paper check booking
+5 - Process an office hour booking from the front
+6 - Process an office hour check booking from the back
+7 - Process an exam paper check booking from the front
+8 - Process an exam paper check booking from the back
+>> Please enter your seat number for booking an exam paper check: 
+Welcome to the office hour and exam paper check booking system!
+0 - Exit
+1 - Print the office hour queue
+2 - Print the exam paper check queue
+3 - Add an office hour booking
+4 - Add an exam paper check booking
+5 - Process an office hour booking from the front
+6 - Process an office hour check booking from the back
+7 - Process an exam paper check booking from the front
+8 - Process an exam paper check booking from the back
+>> Please enter your seat number for booking an exam paper check: 
+Welcome to the office hour and exam paper check booking system!
+0 - Exit
+1 - Print the office hour queue
+2 - Print the exam paper check queue
+3 - Add an office hour booking
+4 - Add an exam paper check booking
+5 - Process an office hour booking from the front
+6 - Process an office hour check booking from the back
+7 - Process an exam paper check booking from the front
+8 - Process an exam paper check booking from the back
+>> Please enter your seat number for booking an exam paper check: 
+Welcome to the office hour and exam paper check booking system!
+0 - Exit
+1 - Print the office hour queue
+2 - Print the exam paper check queue
+3 - Add an office hour booking
+4 - Add an exam paper check booking
+5 - Process an office hour booking from the front
+6 - Process an office hour check booking from the back
+7 - Process an exam paper check booking from the front
+8 - Process an exam paper check booking from the back
+>> There are 8 exam paper check booking.
+The elements of this deque are: 2011 2012 2211 2611 2711 3021 3031 3111 
+
+Welcome to the office hour and exam paper check booking system!
+0 - Exit
+1 - Print the office hour queue
+2 - Print the exam paper check queue
+3 - Add an office hour booking
+4 - Add an exam paper check booking
+5 - Process an office hour booking from the front
+6 - Process an office hour check booking from the back
+7 - Process an exam paper check booking from the front
+8 - Process an exam paper check booking from the back
+>> Processing a paper checking request from the front.
+Checking paper with student in seat 2011.
+
+Welcome to the office hour and exam paper check booking system!
+0 - Exit
+1 - Print the office hour queue
+2 - Print the exam paper check queue
+3 - Add an office hour booking
+4 - Add an exam paper check booking
+5 - Process an office hour booking from the front
+6 - Process an office hour check booking from the back
+7 - Process an exam paper check booking from the front
+8 - Process an exam paper check booking from the back
+>> Processing a paper checking request from the back.
+Checking paper with student in seat 3111.
+
+Welcome to the office hour and exam paper check booking system!
+0 - Exit
+1 - Print the office hour queue
+2 - Print the exam paper check queue
+3 - Add an office hour booking
+4 - Add an exam paper check booking
+5 - Process an office hour booking from the front
+6 - Process an office hour check booking from the back
+7 - Process an exam paper check booking from the front
+8 - Process an exam paper check booking from the back
+>> Processing a paper checking request from the front.
+Checking paper with student in seat 2012.
+
+Welcome to the office hour and exam paper check booking system!
+0 - Exit
+1 - Print the office hour queue
+2 - Print the exam paper check queue
+3 - Add an office hour booking
+4 - Add an exam paper check booking
+5 - Process an office hour booking from the front
+6 - Process an office hour check booking from the back
+7 - Process an exam paper check booking from the front
+8 - Process an exam paper check booking from the back
+>> Processing a paper checking request from the front.
+Checking paper with student in seat 2211.
+
+Welcome to the office hour and exam paper check booking system!
+0 - Exit
+1 - Print the office hour queue
+2 - Print the exam paper check queue
+3 - Add an office hour booking
+4 - Add an exam paper check booking
+5 - Process an office hour booking from the front
+6 - Process an office hour check booking from the back
+7 - Process an exam paper check booking from the front
+8 - Process an exam paper check booking from the back
+>> There are 4 exam paper check booking.
+The elements of this deque are: 2611 2711 3021 3031 
+
+Welcome to the office hour and exam paper check booking system!
+0 - Exit
+1 - Print the office hour queue
+2 - Print the exam paper check queue
+3 - Add an office hour booking
+4 - Add an exam paper check booking
+5 - Process an office hour booking from the front
+6 - Process an office hour check booking from the back
+7 - Process an exam paper check booking from the front
+8 - Process an exam paper check booking from the back
+>> Processing a paper checking request from the back.
+Checking paper with student in seat 3031.
+
+Welcome to the office hour and exam paper check booking system!
+0 - Exit
+1 - Print the office hour queue
+2 - Print the exam paper check queue
+3 - Add an office hour booking
+4 - Add an exam paper check booking
+5 - Process an office hour booking from the front
+6 - Process an office hour check booking from the back
+7 - Process an exam paper check booking from the front
+8 - Process an exam paper check booking from the back
+>> Processing a paper checking request from the back.
+Checking paper with student in seat 3021.
+
+Welcome to the office hour and exam paper check booking system!
+0 - Exit
+1 - Print the office hour queue
+2 - Print the exam paper check queue
+3 - Add an office hour booking
+4 - Add an exam paper check booking
+5 - Process an office hour booking from the front
+6 - Process an office hour check booking from the back
+7 - Process an exam paper check booking from the front
+8 - Process an exam paper check booking from the back
+>> There are 2 exam paper check booking.
+The elements of this deque are: 2611 2711 
+
+Welcome to the office hour and exam paper check booking system!
+0 - Exit
+1 - Print the office hour queue
+2 - Print the exam paper check queue
+3 - Add an office hour booking
+4 - Add an exam paper check booking
+5 - Process an office hour booking from the front
+6 - Process an office hour check booking from the back
+7 - Process an exam paper check booking from the front
+8 - Process an exam paper check booking from the back
+>> 

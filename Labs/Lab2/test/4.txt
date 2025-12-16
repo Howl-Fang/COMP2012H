@@ -1,0 +1,2 @@
+Please input the test case to run: Testing add_review & get_average_rating
+The average review score is 4.25 and 0.

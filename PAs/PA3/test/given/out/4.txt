@@ -1,0 +1,4 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing List<std::string>::add / List<std::string>::contains
+The list does not contain COMP 2012.

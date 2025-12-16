@@ -1,0 +1,10 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing List<List<int>>::filter
+The elements in each list after filtering are:
+The elements of list 1 are:
+83 78 65 80 
+The elements of list 2 are:
+83 78 
+The elements of list 3 are:
+65 80 

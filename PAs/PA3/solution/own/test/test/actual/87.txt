@@ -1,0 +1,5 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing List<Course>::remove
+Removing out of range!
+After removing the 4th element, COMP 3311 exist in the list.

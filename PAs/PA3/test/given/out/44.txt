@@ -1,0 +1,4 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing Map<std::string, int>::get
+The value associated with COMP 1023 in the map is 0.

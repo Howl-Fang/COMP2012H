@@ -1,0 +1,11 @@
+CREATE
+ADD 0 Isle of the Dead
+ADD 0 Piano Concerto No. 3
+ADD 0 Etudes-Tableaux, Op. 39
+ADD 0 Variations on a Theme by Corelli
+UNDO 0
+UNDO 0
+UNDO 0
+UNDO 0
+UNDO 0
+EXIT

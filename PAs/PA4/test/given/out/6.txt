@@ -1,0 +1,7 @@
+Enter a nonzero positive integer to run the corresponding test.
+Enter 0 to use the social media frontend.
+>> Testing Post::get_likes / Post::has_liked / Post::add_like / Post::remove_like
+The first user has liked this post!
+The total number of likes is 2.
+The first user has not liked this post!
+The total number of likes is 1.

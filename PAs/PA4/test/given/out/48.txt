@@ -1,0 +1,8 @@
+Enter a nonzero positive integer to run the corresponding test.
+Enter 0 to use the social media frontend.
+>> Testing SocialMedia::recommend_accounts
+The number of accounts followed is 3.
+The following accounts are recommended:
+Poke
+Solanum
+Avens

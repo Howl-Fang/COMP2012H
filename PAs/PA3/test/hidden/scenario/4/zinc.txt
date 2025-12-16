@@ -1,0 +1,2 @@
+ZINC
+ZINC (ZINC is not CASS) is a replacement of the old CASS homework submission system for computer science courses. ZINC offers instant feedback for programming homework, and the ability to regrade assignments in batch. ZINC is a previous final year project of computer science students, and is one of the most practical projects created yet.

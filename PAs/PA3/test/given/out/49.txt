@@ -1,0 +1,11 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing Map<std::string, int>::merge
+The pairs in the map are as follows:
+COMP 1023, 3
+COMP 2011, 4
+COMP 2012H, 5
+COMP 4981, 6
+COMP 2012, 4
+COMP 3021, 3
+COMP 3031, 3

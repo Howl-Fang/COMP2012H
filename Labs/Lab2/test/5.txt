@@ -1,0 +1,2 @@
+Please input the test case to run: Testing merge_branch_reviews
+The main restaurant and the branches now have 4, 1 and 1 reviews.

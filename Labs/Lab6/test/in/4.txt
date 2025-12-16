@@ -1,0 +1,14 @@
+CREATE
+CREATE
+ADD 0 Fantasie, Op. 49
+ADD 0 Fantasie-Polonaise, Op. 61
+ADD 1 Funerailles
+ADD 1 Dante Sonata
+ADD 0 Piano Sonata No. 3, Op. 58
+UNDO 0
+ADD 0 Piano Sonata No. 2, Op. 35
+UNDO 0
+REDO 0
+REDO 0
+DELETE 1
+EXIT

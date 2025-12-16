@@ -1,0 +1,5 @@
+Please enter the test case to run: Testing Config::add_submission
+The highest score for student 0 in config 1 is: 5, out of 1 total submissions for all students.
+The highest score for student 0 in config 1 is: 6, out of 3 total submissions for all students.
+The highest score for student 0 in config 2 is: 2, out of 3 total submissions for all students.
+The highest score for student 1 in config 2 is: 6, out of 3 total submissions for all students.

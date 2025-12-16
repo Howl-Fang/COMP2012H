@@ -1,0 +1,7 @@
+Please enter the test case number.
+>> Testing DrinkCatalogue::add_drink
+The sorted drinks in default order are:
+Mojito ($56) 32mL, Sold out :(
+Martini ($48) 40mL, Available!
+Bloody Mary ($42) 29mL, Available!
+Pina Colada ($42) 29mL, Available!

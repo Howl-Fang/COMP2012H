@@ -1,0 +1,5 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing List<std::string>::flatMap
+The original list is: Map Reduce Filter 
+The new list is: M a p R e d u c e F i l t e r 

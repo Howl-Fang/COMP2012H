@@ -1,0 +1,2 @@
+Student Information System
+The SIS (Student Information System) is mainly used for the registration of courses and grade release. Each student has a timeslot for course registration during each course registration period. During those periods, SIS regularly lags due to the large amount of requests. While some have used tricks such as using the UST VPN to speed up loading, there is insufficient evidence that this is effective.

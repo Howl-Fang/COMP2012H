@@ -1,0 +1,4 @@
+Please input the test case to run: Testing initialize_restaurant / cleanup_restaurant
+Restaurant IDs are 0 and 1.
+Restaurant names are Via Tokyo and Gold Rice Bowl.
+Restaurant addresses are Shop 1A-1B, 102-126 Leighton Road, Causeway Bay, Hong Kong and HKUST, Clear Water Bay, Kowloon, Hong Kong.

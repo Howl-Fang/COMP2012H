@@ -1,0 +1,7 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing SearchEngine::query(Map&)
+The result of searching for "Lag Q&A Student" is:
+1.21573 Document 5, student information system
+0.123797 Document 0, communication directory
+0.0821379 Document 2, piazza

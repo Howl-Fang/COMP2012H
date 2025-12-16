@@ -1,0 +1,6 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing SearchEngine::query(Map&)
+The result of searching for "A To At Since In" is:
+0.102362 Document 1, designing exams
+0.0875044 Document 2, designing programming assignments

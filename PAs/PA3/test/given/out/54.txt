@@ -1,0 +1,4 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing SearchVector::cosine_similarity
+The cosine similaririty of the two vectors is 0.877058.

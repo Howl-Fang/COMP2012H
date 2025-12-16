@@ -1,0 +1,5 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing List<std::string>::filter
+The original list is: Ha Haha Hahaha 
+The new list is: Ha Haha 

@@ -1,0 +1,5 @@
+Please input the test case to run: Testing get_meal_type_distribution
+There are 3 types of reviews on this restaurant. The following meal types are recorded:
+Breakfast: 1
+Dinner: 2
+Others: 2

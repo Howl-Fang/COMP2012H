@@ -1,0 +1,4 @@
+Enter a nonzero positive integer to run the corresponding test.
+Enter 0 to use the social media frontend.
+>> Testing cosine_sim
+The cosine similarity of the two vectors is 0.408248.

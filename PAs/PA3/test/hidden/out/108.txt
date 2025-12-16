@@ -1,0 +1,5 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing List<Course>::filter
+The elements in the list after filtering are:
+COMP4222(Machine Learning with Structured Data) COMP4311(Principles of Database Design) 

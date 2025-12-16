@@ -1,0 +1,37 @@
+=== Memory Manager Test Program ===
+=== Memory Manager Command Interface ===
+Supported commands:
+  ADD <type>,<size>,<address>    - Add a memory block
+  REMOVE <type>,<size>,<address> - Remove a memory block
+  HAS <type>,<size>,<address>    - Check if block exists
+  SORT                           - Sort blocks by address, then size
+  PRINT                          - Print memory map
+  HELP                           - Show this help message
+  QUIT                           - Exit program
+
+For types, you can use: 0 = KERNEL, 1 = USER, 2 = CACHE (or use the names directly)
+Example: ADD 0,4096,1000
+Example: REMOVE KERNEL,4096,1000
+
+> Added block: type=0, size=16384, address=0x5000
+> Added block: type=1, size=1024, address=0x4000
+> Added block: type=2, size=8192, address=0x2000
+> Added block: type=2, size=4096, address=0x6000
+> Added block: type=1, size=2048, address=0x3000
+> Added block: type=0, size=4096, address=0x1000
+> Memory blocks sorted by type, then by address then size.
+> === Memory Map ===
+Kernel blocks:
+Block at 0x1000: 4096 bytes
+Block at 0x5000: 16384 bytes
+
+User blocks:
+Block at 0x3000: 2048 bytes
+Block at 0x4000: 1024 bytes
+
+Cache blocks:
+Block at 0x2000: 8192 bytes
+Block at 0x6000: 4096 bytes
+==================
+> Exiting...
+=== Program terminated successfully ===

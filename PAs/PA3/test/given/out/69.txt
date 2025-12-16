@@ -1,0 +1,6 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing SearchEngine::query(Map&)
+The result of searching for "music" is:
+0.190117	Document 4, time signatures
+0.0885615	Document 2, ornaments in the baroque period

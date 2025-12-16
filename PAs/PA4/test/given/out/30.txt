@@ -1,0 +1,4 @@
+Enter a nonzero positive integer to run the corresponding test.
+Enter 0 to use the social media frontend.
+>> Testing ReplyPost::get_original
+The original post of the reply post is: Option with some value.

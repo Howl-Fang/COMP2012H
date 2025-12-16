@@ -1,0 +1,7 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing Map<int, Map<std::string, int>>::merge
+The values of the map are:
+1, (HMAW1905B, 1; MATH1013, 3; )
+2, (COMP2012H, 5; COMP2711, 4; )
+3, (COMP3111H, 4; COMP3511, 3; )

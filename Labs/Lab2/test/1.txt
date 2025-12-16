@@ -1,0 +1,4 @@
+Please input the test case to run: Testing initialize_review / cleanup_review
+The ratings are 3 and 1.
+The texts are The food is good, but a bit pricy. and Even worse than cold fries..
+The meal types are 0 and 2.

@@ -1,0 +1,5 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing List<int>::sort
+The original list is: 3 -1 5 2 
+The new list (in descending order) is: 5 3 2 -1 

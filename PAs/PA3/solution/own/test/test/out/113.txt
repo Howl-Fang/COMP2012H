@@ -1,0 +1,5 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing List<List<Course>>::flat_map
+The value after flat-mapping is:
+Introduction to Language Music of the World Enjoyment of Classical Music Multimedia Computing Music Video Creation 

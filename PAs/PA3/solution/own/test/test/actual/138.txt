@@ -1,0 +1,6 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing Map<int, Map<std::string, int>>::get
+The values associated with the key 2 are:
+COMP3111H, 4
+COMP3511, 3

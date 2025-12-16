@@ -1,0 +1,85 @@
+Welcome to the office hour and exam paper check booking system!
+0 - Exit
+1 - Print the office hour queue
+2 - Print the exam paper check queue
+3 - Add an office hour booking
+4 - Add an exam paper check booking
+5 - Process an office hour booking from the front
+6 - Process an office hour check booking from the back
+7 - Process an exam paper check booking from the front
+8 - Process an exam paper check booking from the back
+>> There are 0 office hour bookings.
+The elements of this deque are: 
+
+Welcome to the office hour and exam paper check booking system!
+0 - Exit
+1 - Print the office hour queue
+2 - Print the exam paper check queue
+3 - Add an office hour booking
+4 - Add an exam paper check booking
+5 - Process an office hour booking from the front
+6 - Process an office hour check booking from the back
+7 - Process an exam paper check booking from the front
+8 - Process an exam paper check booking from the back
+>> Please enter your name for booking an office hour timeslot: Your office hour booking has been added!
+
+Welcome to the office hour and exam paper check booking system!
+0 - Exit
+1 - Print the office hour queue
+2 - Print the exam paper check queue
+3 - Add an office hour booking
+4 - Add an exam paper check booking
+5 - Process an office hour booking from the front
+6 - Process an office hour check booking from the back
+7 - Process an exam paper check booking from the front
+8 - Process an exam paper check booking from the back
+>> Please enter your name for booking an office hour timeslot: Your office hour booking has been added!
+
+Welcome to the office hour and exam paper check booking system!
+0 - Exit
+1 - Print the office hour queue
+2 - Print the exam paper check queue
+3 - Add an office hour booking
+4 - Add an exam paper check booking
+5 - Process an office hour booking from the front
+6 - Process an office hour check booking from the back
+7 - Process an exam paper check booking from the front
+8 - Process an exam paper check booking from the back
+>> Please enter your name for booking an office hour timeslot: Your office hour booking has been added!
+
+Welcome to the office hour and exam paper check booking system!
+0 - Exit
+1 - Print the office hour queue
+2 - Print the exam paper check queue
+3 - Add an office hour booking
+4 - Add an exam paper check booking
+5 - Process an office hour booking from the front
+6 - Process an office hour check booking from the back
+7 - Process an exam paper check booking from the front
+8 - Process an exam paper check booking from the back
+>> Please enter your name for booking an office hour timeslot: Your office hour booking has been added!
+
+Welcome to the office hour and exam paper check booking system!
+0 - Exit
+1 - Print the office hour queue
+2 - Print the exam paper check queue
+3 - Add an office hour booking
+4 - Add an exam paper check booking
+5 - Process an office hour booking from the front
+6 - Process an office hour check booking from the back
+7 - Process an exam paper check booking from the front
+8 - Process an exam paper check booking from the back
+>> There are 4 office hour bookings.
+The elements of this deque are: J.S.Bach W.A.Mozart F.Chopin A.Berg 
+
+Welcome to the office hour and exam paper check booking system!
+0 - Exit
+1 - Print the office hour queue
+2 - Print the exam paper check queue
+3 - Add an office hour booking
+4 - Add an exam paper check booking
+5 - Process an office hour booking from the front
+6 - Process an office hour check booking from the back
+7 - Process an exam paper check booking from the front
+8 - Process an exam paper check booking from the back
+>> 

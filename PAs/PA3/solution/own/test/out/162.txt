@@ -1,0 +1,7 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing Document::to_title_vector
+The weights of the search vector are:
+Constructor, 1
+Document, 1
+Testing, 1

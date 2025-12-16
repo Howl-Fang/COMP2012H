@@ -1,0 +1,9 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing SearchEngine::suggest_similar
+The result of searching for similar documents as ust space is:
+0.600859 Document 5, student information system
+0.465933 Document 2, piazza
+0.453928 Document 4, timetable planner
+0.434038 Document 1, zinc
+0.292603 Document 0, communication directory

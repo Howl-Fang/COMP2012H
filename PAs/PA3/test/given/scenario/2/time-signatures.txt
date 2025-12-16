@@ -1,0 +1,2 @@
+Time Signatures
+In western classical music, time signatures tell how the "pulse" or the rhythm of the music is counted. Normally, time signatures are divided into two types. Simple time signatures are counted in twos (one, two), and compound time signatures are counted in threes (one, two, three). If there are four "threes" in a single bar, then the time signature is quadruple compound time, et cetera. One thing to note is that time signatueres do not tell you how fast the music is. For that, you need to read the tempo markings.

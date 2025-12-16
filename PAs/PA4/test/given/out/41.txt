@@ -1,0 +1,5 @@
+Enter a nonzero positive integer to run the corresponding test.
+Enter 0 to use the social media frontend.
+>> Testing SocialMedia::has_user(int) / SocialMedia::has_user(const std::string&) / SocialMedia::create_user / SocialMedia::get_user
+The user Melorae does not exist.
+The user with ID 100 does not exist.

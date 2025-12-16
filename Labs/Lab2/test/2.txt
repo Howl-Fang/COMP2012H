@@ -1,0 +1,7 @@
+Please input the test case to run: Testing add_comment
+The number of comments are 3 and 0.
+Printing commments of review one:
+Kind of overrated?
+Quality makes up for the high price tag. Worth every penny!
+Is this where to post questions for Lab 2?
+Printing comments of review two:

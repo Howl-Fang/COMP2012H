@@ -1,0 +1,8 @@
+Enter a nonzero positive integer to run the corresponding test.
+Enter 0 to use the social media frontend.
+>> Testing RegularPost::display
+The displayed post looks like this:
+Title:	Help Needed! Stuck in ancient ruins
+Text:	Please send help to Brittle Hollow! I've been stuck in the ruins for...
+Media:	None
+Liked by: 0 people

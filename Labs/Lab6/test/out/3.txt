@@ -1,0 +1,12 @@
+Spotify: You have launched a Spotify app.
+Playlist_0 Create: Let's jam!
+Playlist_0 Add: Isle of the Dead
+Playlist_0 Add: Piano Concerto No. 3
+Playlist_0 Add: Etudes-Tableaux, Op. 39
+Playlist_0 Add: Variations on a Theme by Corelli
+The current status is: Etudes-Tableaux, Op. 39
+The current status is: Piano Concerto No. 3
+The current status is: Isle of the Dead
+The current status is: nullptr
+There is no more to undo!
+Playlist_0 Delete: Goodbye tunes :(

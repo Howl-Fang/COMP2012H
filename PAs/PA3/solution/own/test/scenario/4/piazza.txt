@@ -1,0 +1,2 @@
+Piazza
+Piazza is a Q&A platform used by computer science courses. It offers students the ability to post (optionally anonymous) questions, and to have them replied to by the instructors of the course.

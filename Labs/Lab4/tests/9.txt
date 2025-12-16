@@ -1,0 +1,3 @@
+Please enter the test case to run: Testing Assignment::get_average_score
+The average score of the assignment is 1.73333.
+The average score of the assignment is 2.8.

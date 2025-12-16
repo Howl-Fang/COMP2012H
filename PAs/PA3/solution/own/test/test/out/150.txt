@@ -1,0 +1,6 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing Map<List<int>, List<std::string>>::merge
+The values of the map are:
+1839931115 , base64 base64 
+34284 4771855 , hex SNAP hex SNAP 

@@ -1,0 +1,7 @@
+Please enter 0 for using the search engine frontend.
+Enter a positive integer to run the corresponding test case.
+Testing SearchEngine::suggest_similar
+The result of searching for similar documents as zinc is:
+0.413287 Document 2, piazza
+0.383425 Document 4, timetable planner
+0.270759 Document 0, communication directory

@@ -1,0 +1,8 @@
+Enter a nonzero positive integer to run the corresponding test.
+Enter 0 to use the social media frontend.
+>> Testing ReplyPost::display
+The displayed post looks like this:
+Title:	Backend Materials Support
+Reposts:	Constructing Heat-Proof Protection
+Reply:	As one of the experts on high-temperature metallurgy, I have long been fascinated by the prospect...
+Liked by: 0 people

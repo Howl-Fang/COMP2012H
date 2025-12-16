@@ -1,0 +1,8 @@
+Enter a nonzero positive integer to run the corresponding test.
+Enter 0 to use the social media frontend.
+>> Testing SocialMedia::show_interest_feed
+The number of posts in the feed is 3.
+The posts are:
+Power Delivery in Dynamic Systems
+Orbital Power Delivery
+Modularize your Power Supplies

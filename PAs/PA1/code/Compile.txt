@@ -1,0 +1,3 @@
+g++ -o main -fsanitize=address,leak,undefined -std=c++11 -Wall -Werror=vla *.cpp
+
+g++ -o main  -std=c++11 -Wall -Werror=vla *.cpp

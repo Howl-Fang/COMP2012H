@@ -1,0 +1,7 @@
+Enter a nonzero positive integer to run the corresponding test.
+Enter 0 to use the social media frontend.
+>> Testing User::compute_total_popularity
+The total popularity of user 1 is 10.652.
+The total popularity of user 2 is 1.6.
+The total popularity of user 3 is 7.
+The total popularity of user 4 is 10.652.

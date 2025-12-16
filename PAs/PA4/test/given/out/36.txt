@@ -1,0 +1,3 @@
+Enter a nonzero positive integer to run the corresponding test.
+Enter 0 to use the social media frontend.
+>> Testing SocialMedia::SocialMedia(const json&)
